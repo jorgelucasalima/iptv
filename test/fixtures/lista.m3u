@@ -1,0 +1,63 @@
+#EXTM3U x-tvg-url="http://127.0.0.1:8765/test/fixtures/guia.xml"
+#EXTINF:-1 tvg-id="noticias.br" tvg-name="Noticias 24h" tvg-logo="" group-title="Notícias",Notícias 24h HD
+http://127.0.0.1:8765/test/fixtures/stream1.m3u8
+#EXTINF:-1 tvg-id="esporte.br" group-title="Esportes",Esporte Total, "Ao Vivo"
+#EXTVLCOPT:http-user-agent=MeuPlayer/1.0
+http://127.0.0.1:8765/test/fixtures/stream2.m3u8
+#EXTINF:-1 tvg-name="Filmes Classicos" group-title="Filmes",Filmes Clássicos
+http://127.0.0.1:8765/test/fixtures/stream3.m3u8
+#EXTINF:-1,Sem Grupo
+#EXTGRP:Variedades
+http://127.0.0.1:8765/test/fixtures/stream4.m3u8
+#EXTINF:-1 group-title="Variedades",Canal Teste 5
+http://127.0.0.1:8765/s/5.m3u8
+#EXTINF:-1 group-title="Variedades",Canal Teste 6
+http://127.0.0.1:8765/s/6.m3u8
+#EXTINF:-1 group-title="Variedades",Canal Teste 7
+http://127.0.0.1:8765/s/7.m3u8
+#EXTINF:-1 group-title="Variedades",Canal Teste 8
+http://127.0.0.1:8765/s/8.m3u8
+#EXTINF:-1 group-title="Variedades",Canal Teste 9
+http://127.0.0.1:8765/s/9.m3u8
+#EXTINF:-1 group-title="Variedades",Canal Teste 10
+http://127.0.0.1:8765/s/10.m3u8
+#EXTINF:-1 group-title="Variedades",Canal Teste 11
+http://127.0.0.1:8765/s/11.m3u8
+#EXTINF:-1 group-title="Variedades",Canal Teste 12
+http://127.0.0.1:8765/s/12.m3u8
+#EXTINF:-1 group-title="Variedades",Canal Teste 13
+http://127.0.0.1:8765/s/13.m3u8
+#EXTINF:-1 group-title="Variedades",Canal Teste 14
+http://127.0.0.1:8765/s/14.m3u8
+#EXTINF:-1 group-title="Variedades",Canal Teste 15
+http://127.0.0.1:8765/s/15.m3u8
+#EXTINF:-1 group-title="Variedades",Canal Teste 16
+http://127.0.0.1:8765/s/16.m3u8
+#EXTINF:-1 group-title="Variedades",Canal Teste 17
+http://127.0.0.1:8765/s/17.m3u8
+#EXTINF:-1 group-title="Variedades",Canal Teste 18
+http://127.0.0.1:8765/s/18.m3u8
+#EXTINF:-1 group-title="Variedades",Canal Teste 19
+http://127.0.0.1:8765/s/19.m3u8
+#EXTINF:-1 group-title="Variedades",Canal Teste 20
+http://127.0.0.1:8765/s/20.m3u8
+#EXTINF:-1 group-title="Variedades",Canal Teste 21
+http://127.0.0.1:8765/s/21.m3u8
+#EXTINF:-1 group-title="Variedades",Canal Teste 22
+http://127.0.0.1:8765/s/22.m3u8
+#EXTINF:-1 group-title="Variedades",Canal Teste 23
+http://127.0.0.1:8765/s/23.m3u8
+#EXTINF:-1 group-title="Variedades",Canal Teste 24
+http://127.0.0.1:8765/s/24.m3u8
+#EXTINF:-1 group-title="Variedades",Canal Teste 25
+http://127.0.0.1:8765/s/25.m3u8
+#EXTINF:-1 group-title="Variedades",Canal Teste 26
+http://127.0.0.1:8765/s/26.m3u8
+#EXTINF:-1 group-title="Variedades",Canal Teste 27
+http://127.0.0.1:8765/s/27.m3u8
+#EXTINF:-1 group-title="Variedades",Canal Teste 28
+http://127.0.0.1:8765/s/28.m3u8
+#EXTINF:-1 group-title="Variedades",Canal Teste 29
+http://127.0.0.1:8765/s/29.m3u8
+#EXTINF:-1 group-title="Variedades",Canal Teste 30
+http://127.0.0.1:8765/s/30.m3u8

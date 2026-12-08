@@ -1,0 +1,4 @@
+test/fixtures/guia.xml
+*.wgt
+.buildResult/
+node_modules/

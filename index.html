@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=1920, height=1080, user-scalable=no">
+    <title>IPTV Player</title>
+    <link rel="stylesheet" href="css/style.css">
+    <!-- Disponível só na TV Samsung; no navegador o app usa <video> no lugar do AVPlay -->
+    <script src="$WEBAPIS/webapis/webapis.js"></script>
+</head>
+<body>
+<div id="app">
+
+    <!-- Vídeo: AVPlay desenha atrás do <object>; o <video> é o fallback fora da TV -->
+    <object id="av-player" type="application/avplayer"></object>
+    <video id="html5-player" playsinline></video>
+
+    <!-- Tela principal: categorias | canais | detalhes -->
+    <section id="browser" class="screen">
+        <header class="topbar">
+            <div class="brand">IPTV <span>Player</span></div>
+            <div id="status" class="status"></div>
+            <div class="clock" id="clock"></div>
+        </header>
+        <div class="columns">
+            <nav class="col col-groups">
+                <h2>Categorias</h2>
+                <ul id="groups" class="list"></ul>
+            </nav>
+            <div class="col col-channels">
+                <h2 id="channels-title">Canais</h2>
+                <ul id="channels" class="list"></ul>
+            </div>
+            <aside class="col col-details">
+                <div id="preview" class="preview"><span>Pré-visualização</span></div>
+                <div id="details"></div>
+            </aside>
+        </div>
+        <footer class="hints">
+            <span><i class="k ok">OK</i> Assistir</span>
+            <span><i class="k yellow"></i> Favorito</span>
+            <span><i class="k green"></i> Buscar</span>
+            <span><i class="k blue"></i> Configurações</span>
+            <span><i class="k">CH ▲▼</i> Página</span>
+        </footer>
+    </section>
+
+    <!-- OSD sobre o vídeo em tela cheia -->
+    <section id="osd" class="osd hidden">
+        <div class="osd-left">
+            <img id="osd-logo" alt="">
+            <div>
+                <div class="osd-num" id="osd-num"></div>
+                <div class="osd-name" id="osd-name"></div>
+            </div>
+        </div>
+        <div class="osd-epg" id="osd-epg"></div>
+        <div class="osd-msg" id="osd-msg"></div>
+    </section>
+    <div id="numpad" class="numpad hidden"></div>
+
+    <!-- Configurações -->
+    <section id="settings" class="screen dialog hidden">
+        <div class="panel">
+            <h1>Configurações</h1>
+            <label>URL da lista (M3U / M3U8)
+                <input id="in-playlist" type="url" class="focusable" placeholder="http://seu-provedor/lista.m3u">
+            </label>
+            <label>URL do guia EPG (XMLTV, opcional; .xml ou .xml.gz)
+                <input id="in-epg" type="url" class="focusable" placeholder="Deixe vazio para usar o x-tvg-url da lista">
+            </label>
+            <label>Agente HTTP (User-Agent, opcional)
+                <input id="in-ua" type="text" class="focusable" placeholder="Usado só no player AVPlay">
+            </label>
+            <div class="buttons">
+                <button id="btn-save" class="focusable">Salvar e carregar</button>
+                <button id="btn-clear-fav" class="focusable">Limpar favoritos</button>
+                <button id="btn-cancel" class="focusable">Voltar</button>
+            </div>
+            <p class="note">Use apenas listas de conteúdo que você tem direito de assistir.</p>
+        </div>
+    </section>
+
+    <!-- Busca -->
+    <section id="search" class="screen dialog hidden">
+        <div class="panel">
+            <h1>Buscar canal</h1>
+            <input id="in-search" type="text" class="focusable" placeholder="Nome do canal">
+            <div class="buttons">
+                <button id="btn-search" class="focusable">Buscar</button>
+                <button id="btn-search-cancel" class="focusable">Voltar</button>
+            </div>
+        </div>
+    </section>
+
+    <div id="toast" class="toast hidden"></div>
+    <div id="loading" class="loading hidden"><div class="spinner"></div><span id="loading-text">Carregando…</span></div>
+</div>
+
+<script src="js/util.js"></script>
+<script src="js/m3u.js"></script>
+<script src="js/epg.js"></script>
+<script src="js/storage.js"></script>
+<script src="js/player.js"></script>
+<script src="js/keys.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

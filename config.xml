@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<widget xmlns="http://www.w3.org/ns/widgets"
+        xmlns:tizen="http://tizen.org/ns/widgets"
+        id="http://jorgelucasalima.dev/TizenIPTV"
+        version="1.0.0"
+        viewmodes="maximized">
+    <tizen:application id="JlaIptv001.TizenIPTV" package="JlaIptv001" required_version="2.3"/>
+    <tizen:profile name="tv-samsung"/>
+    <name>IPTV Player</name>
+    <description>Player de IPTV para listas M3U/M3U8 e guia XMLTV informados pelo usuário.</description>
+    <content src="index.html"/>
+    <icon src="icon.png"/>
+    <access origin="*" subdomains="true"/>
+
+    <tizen:privilege name="http://tizen.org/privilege/internet"/>
+    <tizen:privilege name="http://tizen.org/privilege/tv.inputdevice"/>
+    <tizen:privilege name="http://developer.samsung.com/privilege/network.public"/>
+
+    <tizen:setting screen-orientation="landscape"
+                   context-menu="disable"
+                   background-support="disable"
+                   encryption="disable"
+                   install-location="auto"
+                   hwkey-event="enable"/>
+</widget>
